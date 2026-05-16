@@ -53,6 +53,6 @@ and cybersecurity.
 ---
 
 ## 🔗 Links
-- 📁 Portfolium Portfolio: [portfolium.com/mdraufulislam](#)
+- 📁 Portfolium Portfolio: [https://portfolium.com/mdrIslam-3](#)
 - 💼 Target Job 1: IT Support Officer — Hays Recruitment, Sydney
 - 💼 Target Job 2: IT Technician — FourQuarters Recruitment, Sydney
